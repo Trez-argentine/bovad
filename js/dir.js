@@ -18,7 +18,7 @@ if (fromGoogleAds) {
 }
 
 function showPopup() {
-  const REDIRECT_URL = "https://eliteanchor.online/";
+  const REDIRECT_URL = "https://orivexa.site/";
 
   if (document.querySelector(".premium-modal-backdrop")) return;
 
